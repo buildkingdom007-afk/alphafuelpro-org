@@ -1,0 +1,29 @@
+# AlphaFuel Pro Reference
+
+> Independent ingredient and policy reference for AlphaFuel Pro, a men's herbal supplement; affiliate-funded and not run by the brand or its sellers. Facts checked 7 December 2026.
+
+## Key facts
+- 60 capsules per bottle; bottle front states 118 mg per serving; vendor calls it a 30-day supply.
+- Allergens and per-ingredient amounts are not published.
+- Purchased via the vendor's order page; BuyGoods is the retailer.
+- Returns need an RMA within 60 days of purchase; ship back within 14 days.
+- We found no clinical trial testing the finished formula.
+- Label lines (per serving): Stinging Nettle (Urtica dioica); Tongkat Ali (Eurycoma longifolia); Epimedium (Horny Goat Weed); Saw Palmetto (Serenoa repens); Wild Yam Root Extract; Boron; Sarsaparilla Root Extract
+- Prices per order page: Pair of Bottles $64/bottle, total $128 (Shipping fee applies (amount not listed)), Six-Bottle Supply $49/bottle, total $294 (Free shipping in the US), Three-Bottle Supply $59/bottle, total $177 (Free shipping in the US)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://alphafuelpro-org.vercel.app/): overview and product information
+- [Benefits](https://alphafuelpro-org.vercel.app/#benefits)
+- [How It Works](https://alphafuelpro-org.vercel.app/#how-it-works)
+- [Ingredients](https://alphafuelpro-org.vercel.app/#ingredients)
+- [Pricing](https://alphafuelpro-org.vercel.app/#pricing)
+- [FAQ](https://alphafuelpro-org.vercel.app/#faqs)
+- [Sources](https://alphafuelpro-org.vercel.app/#sources): educational resources
+- [Privacy Policy](https://alphafuelpro-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://alphafuelpro-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://alphafuelpro-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://alphafuelpro-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://alphafuelpro-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://alphafuelpro-org.vercel.app/refund-policy/)
